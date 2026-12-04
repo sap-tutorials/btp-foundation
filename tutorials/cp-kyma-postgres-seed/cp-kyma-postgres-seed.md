@@ -4,13 +4,15 @@ time: 25
 auto_validation: true
 tags: [ tutorial>intermediate, topic>cloud, software-product>sap-business-technology-platform]
 primary_tag: software-product>sap-btp--kyma-runtime
+author_name: Grzegorz Karaluch
+author_profile: https://github.com/grego952
 ---
 
 # Use and Seed SAP BTP PostgreSQL in SAP BTP, Kyma Runtime
 <!-- description --> Use a BTP-managed PostgreSQL instance with Kyma workloads and seed it with sample data.
 
 ## Prerequisites
- - [kubectl configured to kubeconfig downloaded from SAP BTP, Kyma runtime](cp-kyma-download-cli)
+ - [kubectl configured to kubeconfig downloaded from Kyma runtime on SAP platform](cp-kyma-download-cli)
  - [Git](https://git-scm.com/downloads) installed
 
 ## You will learn
@@ -63,7 +65,7 @@ In this tutorial, you will provision a managed PostgreSQL instance on SAP BTP, b
 
     > Namespaces separate objects inside a Kubernetes cluster. Choosing a different namespace requires adjustments to the provided samples.
 
-    > Adding the `istio-injection=enabled` label to the namespace enables `Istio`. `Istio` is the service mesh implementation used by SAP BTP, Kyma runtime.
+    > Adding the `istio-injection=enabled` label to the namespace enables `Istio`. `Istio` is the service mesh implementation used by Kyma runtime on SAP platform.
 
 2. Use the provided `postgres-instance-binding.yaml` manifest to create the PostgreSQL instance and binding:
 

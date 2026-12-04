@@ -4,21 +4,23 @@ auto_validation: true
 time: 40
 tags: [ tutorial>intermediate, topic>cloud, software-product>sap-business-technology-platform]
 primary_tag: software-product>sap-btp--kyma-runtime
+author_name: Grzegorz Karaluch
+author_profile: https://github.com/grego952
 ---
 
 # Deploy a Go PostgreSQL API Endpoint in SAP BTP, Kyma Runtime
-<!-- description --> Develop and deploy an PostgreSQL API endpoint written in Go to SAP BTP, Kyma runtime.
+<!-- description --> Develop and deploy an PostgreSQL API endpoint written in Go to Kyma runtime on SAP platform.
 
 ## Prerequisites
   - [Docker](https://www.docker.com/)
   - [Go ](https://golang.org/doc/install)
   - [Git](https://git-scm.com/downloads)
-  - [kubectl configured to kubeconfig downloaded from SAP BTP, Kyma runtime](cp-kyma-download-cli)
+  - [kubectl configured to kubeconfig downloaded from Kyma runtime on SAP platform](cp-kyma-download-cli)
   - [Use and Seed SAP BTP PostgreSQL in SAP BTP, Kyma Runtime](cp-kyma-postgres-seed) tutorial completed
 
 ## You will learn
   - How to configure and build a Go Docker image
-  - How to deploy the Go Docker image to SAP BTP, Kyma runtime
+  - How to deploy the Go Docker image to Kyma runtime on SAP platform
 
 ## Intro
 This tutorial expects that the tutorial [Use and Seed SAP BTP PostgreSQL in SAP BTP, Kyma Runtime](cp-kyma-postgres-seed) has been completed. The Go API will connect to the BTP-managed PostgreSQL instance using the Service Binding Secret available in the Kyma cluster.
@@ -62,7 +64,7 @@ Deploying the image includes:
 
     The `internal` directory contains the rest of the Go application, broken down into three packages: `api`, `config`, and `db`. You can explore their contents to understand the structure and functionality.
 
-    Within the `k8s` directory you can find the Kubernetes/Kyma resources you will apply to your SAP BTP, Kyma runtime.
+    Within the `k8s` directory you can find the Kubernetes/Kyma resources you will apply to your Kyma runtime on SAP platform.
 
     Within the root, you can find `go.mod` and `go.sum` files that are used to manage the dependencies the application uses.
 
@@ -86,7 +88,7 @@ Make sure to replace the value of `<your-docker-id>` with your Docker account ID
    docker push <your-docker-id>/api-postgresql-go
    ```
 
-### Apply resources to SAP BTP, Kyma runtime
+### Apply resources to Kyma runtime on SAP platform
 
 You can find the resource definitions in the `k8s` folder. If you performed any changes in the configuration, these files may also need to be updated. The folder contains the following files that are relevant to this tutorial:
 
@@ -142,7 +144,7 @@ You can find the resource definitions in the `k8s` folder. If you performed any 
      ...
    ```
 
-    > `exact: http://localhost:8080` is only required if you want to locally test the frontend of your application as part of the [Deploy the SAPUI5 Frontend in SAP BTP, Kyma Runtime](https://developers.sap.com/tutorials/cp-kyma-frontend-ui5-postgres.html) tutorial.
+    > `exact: http://localhost:8080` is only required if you want to locally test the frontend of your application as part of the [Deploy the SAPUI5 Frontend in SAP BTP, Kyma Runtime](https://developers.sap.com/tutorials/cp-kyma-frontend-ui5-postgresql.html) tutorial.
 
 8. Apply the APIRule:
 
