@@ -7,10 +7,10 @@ primary_tag: software-product>sap-btp--kyma-runtime
 ---
 
 # Deploy a CAP Application with PostgreSQL in SAP BTP, Kyma Runtime
-<!-- description --> Deploy PostgreSQL in SAP BTP, Kyma runtime for your CAP Bookstore application.
+<!-- description --> Deploy PostgreSQL in Kyma runtime on SAP platform for your CAP Bookstore application.
 
 ## Prerequisites
-  - [SAP BTP, Kyma runtime enabled](cp-kyma-getting-started)
+  - [Kyma runtime on SAP platform enabled](cp-kyma-getting-started)
   - [kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl) installed
   - [Node.js and cds-dk installed](https://cap.cloud.sap/docs/get-started/#node-js-and-cds-dk)
   - [Docker installed](https://www.docker.com/)
@@ -194,4 +194,4 @@ You are now ready to deploy a PostgreSQL instance in your subaccount.
 3. Add `/odata/v4/catalog/Books` at the end of the link. You should see your books and authors.
 
 
-**Congratulations!** You have now deployed your CAP application with PostgreSQL in SAP BTP, Kyma runtime.
+**Congratulations!** You have now deployed your CAP application with PostgreSQL in Kyma runtime on SAP platform.

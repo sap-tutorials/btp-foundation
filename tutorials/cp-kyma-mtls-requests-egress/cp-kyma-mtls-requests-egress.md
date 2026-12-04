@@ -4,6 +4,8 @@ auto_validation: true
 time: 30
 tags: [ tutorial>intermediate, topic>cloud, software-product>sap-business-technology-platform]
 primary_tag: software-product>sap-btp--kyma-runtime
+author_name: Grzegorz Karaluch
+author_profile: https://github.com/grego952
 ---
 
 # Send mTLS Requests Using Istio Egress Gateway in SAP BTP, Kyma Runtime
@@ -13,7 +15,7 @@ primary_tag: software-product>sap-btp--kyma-runtime
   - You need two clusters:
     1. One with the Istio and API Gateway modules added. You will use it to expose the target workload.
     2. One with the Istio module added. You will use it to send requests.
-  - [kubectl configured to kubeconfig downloaded from SAP BTP, Kyma runtime](cp-kyma-download-cli)
+  - [kubectl configured to kubeconfig downloaded from Kyma runtime on SAP platform](cp-kyma-download-cli)
   - [openssl](https://www.openssl.org/)
   - [curl](https://curl.se/)
 
@@ -24,7 +26,7 @@ primary_tag: software-product>sap-btp--kyma-runtime
 
 ## Intro
 
-To follow this tutorial, you must prepare two clusters. You will use one of them to host the target workload, and the other to send requests. The tutorial guides you through the process of generating mTLS certificates and configuring the Istio egress Gateway in SAP BTP, Kyma runtime. This configuration allows you to make mTLS-secured requests from your Kyma runtime cluster to a workload in another cluster.
+To follow this tutorial, you must prepare two clusters. You will use one of them to host the target workload, and the other to send requests. The tutorial guides you through the process of generating mTLS certificates and configuring the Istio egress Gateway in Kyma runtime on SAP platform. This configuration allows you to make mTLS-secured requests from your Kyma runtime cluster to a workload in another cluster.
 
 ---
 
@@ -399,9 +401,9 @@ By default, Istio cannot securely enforce that egress traffic is routed through 
 
 However, you can use Kubernetes NetworkPolicies to restrict namespace traffic, so it only passes through the Istio egress Gateway. NetworkPolicies are the Kubernetes method for enforcing traffic rules within a namespace.
 
-> Support for NetworkPolicies depends on the Kubernetes CNI plugin used in the cluster. By default, SAP BTP, Kyma runtime uses the CNI configuration provided and managed by Gardener, which supports NetworkPolicies. However, if you’ve made any changes, make sure to check the relevant documentation.<br>
+> Support for NetworkPolicies depends on the Kubernetes CNI plugin used in the cluster. By default, Kyma runtime on SAP platform uses the CNI configuration provided and managed by Gardener, which supports NetworkPolicies. However, if you’ve made any changes, make sure to check the relevant documentation.<br>
 
-> In Gardener-based clusters, such as SAP BTP, Kyma runtime, the Network Policy restricting DNS traffic may not work as expected. It is due to the local DNS service used in discovery working outside the CNI. In such cases, define the IP CIDR of the `kube-dns` service in the NetworkPolicy's **ipBlock** section to allow proper DNS resolution.
+> In Gardener-based clusters, such as Kyma runtime on SAP platform, the Network Policy restricting DNS traffic may not work as expected. It is due to the local DNS service used in discovery working outside the CNI. In such cases, define the IP CIDR of the `kube-dns` service in the NetworkPolicy's **ipBlock** section to allow proper DNS resolution.
 
 1. Fetch the IP address of the `kube-dns` Service:
    ```Shell/Bash
