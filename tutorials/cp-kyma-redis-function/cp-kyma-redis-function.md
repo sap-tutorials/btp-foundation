@@ -4,11 +4,13 @@ time: 30
 auto_validation: true
 tags: [ tutorial>intermediate, topic>cloud, software-product>sap-business-technology-platform]
 primary_tag: software-product>sap-btp--kyma-runtime
+author_name: Grzegorz Karaluch
+author_profile: https://github.com/grego952
 ---
 
 # Use Redis in SAP BTP, Kyma Runtime to Store and Retrieve Data
 
-<!-- description --> Deploy Redis and configure two Serverless Functions to cache and retrieve data from the Redis instance within SAP BTP, Kyma runtime.
+<!-- description --> Deploy Redis and configure two Serverless Functions to cache and retrieve data from the Redis instance within Kyma runtime on SAP platform.
 
 ## Prerequisites
 
@@ -38,7 +40,7 @@ This sample provides a Redis deployment and two Serverless Functions that intera
    git clone https://github.com/SAP-samples/kyma-runtime-extension-samples
    ```
 
-### Add the Serverless, Eventing and NATS modules in SAP BTP, Kyma runtime
+### Add the Serverless, Eventing and NATS modules in Kyma runtime on SAP platform
 
 1. Open Kyma dashboard using the **Dashboard URL** link in SAP BTP cockpit.
 
@@ -60,7 +62,7 @@ When you add the Eventing module, you must configure a backened for it. Follow t
 
 ### Deploy Redis
 
-In this step, you will deploy the Redis resources, obtained in [Step 1](#clone-the-git-repository), into SAP BTP, Kyma runtime. These resources include:
+In this step, you will deploy the Redis resources, obtained in [Step 1](#clone-the-git-repository), into Kyma runtime on SAP platform. These resources include:
 
 - `redis.yaml`: The deployment defining the Redis cache configuration.
 - `redis-service.yaml`: The Kubernetes Service which exposes the Redis instance to the two Serverless Functions.
@@ -76,7 +78,7 @@ In this step, you will deploy the Redis resources, obtained in [Step 1](#clone-t
 
 ### Deploy Functions
 
-In this step, you will deploy two Functions into SAP BTP, Kyma runtime that were obtained in [Step 1](#clone-the-git-repository). These resources include:
+In this step, you will deploy two Functions into Kyma runtime on SAP platform that were obtained in [Step 1](#clone-the-git-repository). These resources include:
 
 - `cache-order-function.yaml`: This Function subscribes to an event published by the commerce mock application. Once triggered, it calls back to the commerce mock application to obtain the `totalPriceWithTax` and then cache the information into Redis.
 - `get-order-function.yaml`: This Function is exposed as an API allowing retrieval of data stored within the Redis cache.
