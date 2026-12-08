@@ -1,7 +1,7 @@
 ---
 parser: v2
 author_name: Madeline Schaefer
-author_ profile: https://github.com/Madeline-Schaefer
+author_profile: https://github.com/Madeline-Schaefer
 auto_validation: true
 time: 10
 tags: [tutorial>beginner, software-product>sap-business-technology-platform, software-product-function>sap-btp-cockpit, tutorial>license, software-product-function>sap-private-link-service, software-product-function>sap-btp-command-line-interface]
@@ -15,7 +15,7 @@ primary_tag: software-product-function>sap-private-link-service
 - You have a global account and subaccount on SAP Business Technology Platform with SAP Private Link service entitlement: [Set Up SAP Private Link service ](private-link-onboarding).
 - You have created an AWS Endpoint Service in the Amazon VPC Console. See [Create a service powered by AWS PrivateLink](https://docs.aws.amazon.com/vpc/latest/privatelink/create-endpoint-service.html).
 When creating the Endpoint Service, make sure you allowlist the SAP BTP CF AWS Account IDs as described in [Only allow requests from SAP BTP CF’s AWS account](https://help.sap.com/docs/private-link/private-link1/best-practices-for-secure-endpoint-approval-on-aws).
-- You have enabled Kyma Runtime and configured kubectl CLI. See [Enable SAP BTP, Kyma Runtime Using the Command Line](https://developers.sap.com/tutorials/btp-cli-setup-kyma-cluster.html)
+- You have enabled Kyma Runtime and configured kubectl CLI. See [Enable Kyma runtime on SAP platform Using the Command Line](https://developers.sap.com/tutorials/btp-cli-setup-kyma-cluster.html)
 
 ## You will learn
   - How to create an SAP Private Link instance to connect to your AWS Private Link Service using kubectl CLI
@@ -31,7 +31,7 @@ When creating the Endpoint Service, make sure you allowlist the SAP BTP CF AWS A
 ### Check offerings of Private Link service
 
 
-After you’ve logged in as described in [Enable SAP BTP, Kyma Runtime Using the Command Line, Step 1,](https://developers.sap.com/tutorials/btp-cli-setup-kyma-cluster.html), you can check all available entitlements for your subaccount. Open a command prompt and enter the following command:
+After you’ve logged in as described in [Enable Kyma runtime on SAP platform Using the Command Line, Step 1,](https://developers.sap.com/tutorials/btp-cli-setup-kyma-cluster.html), you can check all available entitlements for your subaccount. Open a command prompt and enter the following command:
 
 ```Shell/Bash
 btp list accounts/entitlements

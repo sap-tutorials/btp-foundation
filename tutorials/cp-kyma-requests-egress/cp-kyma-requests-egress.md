@@ -8,7 +8,7 @@ author_name: Grzegorz Karaluch
 author_profile: https://github.com/grego952
 ---
 
-# Send Requests Using Istio Egress Gateway in SAP BTP, Kyma Runtime
+# Send Requests Using Istio Egress Gateway in Kyma runtime on SAP platform
 <!-- description --> Configure and use the Istio egress Gateway to allow outbound traffic from your Kyma runtime cluster to specific external destinations.
 
 ## Prerequisites

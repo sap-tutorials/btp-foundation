@@ -8,7 +8,7 @@ author_name: Grzegorz Karaluch
 author_profile: https://github.com/grego952
 ---
 
-# Deploy the SAPUI5 Frontend in SAP BTP, Kyma Runtime
+# Deploy the SAPUI5 Frontend in Kyma runtime on SAP platform
 <!-- description --> Develop and deploy the SAPUI5 frontend app in Kyma runtime on SAP platform.
 
 ## Prerequisites
@@ -17,14 +17,14 @@ author_profile: https://github.com/grego952
   - [Git](https://git-scm.com/downloads)
   - [Node.js](https://nodejs.org/en/download/)
   - [UI5 Tooling](https://ui5.github.io/cli/stable/)
-  - [Deploy a Go PostgreSQL API Endpoint in SAP BTP, Kyma Runtime](cp-kyma-api-postgres-golang) tutorial completed
+  - [Deploy a Go PostgreSQL API Endpoint in Kyma runtime on SAP platform](cp-kyma-api-postgres-golang) tutorial completed
 
 ## You will learn
   - How to configure and build SAPUI5 Docker image
   - How to deploy the SAPUI5 Docker image to Kyma runtime on SAP platform
 
 ## Intro
-This tutorial expects that the [Deploy a Go PostgreSQL API Endpoint in SAP BTP, Kyma Runtime](cp-kyma-api-postgres-golang) tutorial has been completed and relies on the database running within Kyma runtime on SAP platform.
+This tutorial expects that the [Deploy a Go PostgreSQL API Endpoint in Kyma runtime on SAP platform](cp-kyma-api-postgres-golang) tutorial has been completed and relies on the database running within Kyma runtime on SAP platform.
 
 Deploying the SAPUI5 Docker image to Kyma runtime on SAP platform includes:
 

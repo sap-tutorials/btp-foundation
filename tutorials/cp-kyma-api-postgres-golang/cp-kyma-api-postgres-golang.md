@@ -8,7 +8,7 @@ author_name: Grzegorz Karaluch
 author_profile: https://github.com/grego952
 ---
 
-# Deploy a Go PostgreSQL API Endpoint in SAP BTP, Kyma Runtime
+# Deploy a Go PostgreSQL API Endpoint in Kyma runtime on SAP platform
 <!-- description --> Develop and deploy an PostgreSQL API endpoint written in Go to Kyma runtime on SAP platform.
 
 ## Prerequisites
@@ -16,14 +16,14 @@ author_profile: https://github.com/grego952
   - [Go ](https://golang.org/doc/install)
   - [Git](https://git-scm.com/downloads)
   - [kubectl configured to kubeconfig downloaded from Kyma runtime on SAP platform](cp-kyma-download-cli)
-  - [Use and Seed SAP BTP PostgreSQL in SAP BTP, Kyma Runtime](cp-kyma-postgres-seed) tutorial completed
+  - [Use and Seed SAP BTP PostgreSQL in Kyma runtime on SAP platform](cp-kyma-postgres-seed) tutorial completed
 
 ## You will learn
   - How to configure and build a Go Docker image
   - How to deploy the Go Docker image to Kyma runtime on SAP platform
 
 ## Intro
-This tutorial expects that the tutorial [Use and Seed SAP BTP PostgreSQL in SAP BTP, Kyma Runtime](cp-kyma-postgres-seed) has been completed. The Go API will connect to the BTP-managed PostgreSQL instance using the Service Binding Secret available in the Kyma cluster.
+This tutorial expects that the tutorial [Use and Seed SAP BTP PostgreSQL in Kyma runtime on SAP platform](cp-kyma-postgres-seed) has been completed. The Go API will connect to the BTP-managed PostgreSQL instance using the Service Binding Secret available in the Kyma cluster.
 
 Deploying the image includes:
 
@@ -144,7 +144,7 @@ You can find the resource definitions in the `k8s` folder. If you performed any 
      ...
    ```
 
-    > `exact: http://localhost:8080` is only required if you want to locally test the frontend of your application as part of the [Deploy the SAPUI5 Frontend in SAP BTP, Kyma Runtime](https://developers.sap.com/tutorials/cp-kyma-frontend-ui5-postgresql.html) tutorial.
+    > `exact: http://localhost:8080` is only required if you want to locally test the frontend of your application as part of the [Deploy the SAPUI5 Frontend in Kyma runtime on SAP platform](https://developers.sap.com/tutorials/cp-kyma-frontend-ui5-postgresql.html) tutorial.
 
 8. Apply the APIRule:
 

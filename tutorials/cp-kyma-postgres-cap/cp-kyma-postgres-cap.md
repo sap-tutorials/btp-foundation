@@ -8,7 +8,7 @@ author_name: Grzegorz Karaluch
 author_profile: https://github.com/grego952
 ---
 
-# Deploy a CAP Application with PostgreSQL in SAP BTP, Kyma Runtime
+# Deploy a CAP Application with PostgreSQL in Kyma runtime on SAP platform
 <!-- description --> Deploy PostgreSQL in Kyma runtime on SAP platform for your CAP Bookstore application.
 
 ## Prerequisites

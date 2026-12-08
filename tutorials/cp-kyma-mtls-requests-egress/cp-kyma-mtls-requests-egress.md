@@ -8,7 +8,7 @@ author_name: Grzegorz Karaluch
 author_profile: https://github.com/grego952
 ---
 
-# Send mTLS Requests Using Istio Egress Gateway in SAP BTP, Kyma Runtime
+# Send mTLS Requests Using Istio Egress Gateway in Kyma runtime on SAP platform
 <!-- description --> Learn how to configure and use the Istio egress Gateway to allow mTLS-secured outbound traffic between clusters.
 
 ## Prerequisites

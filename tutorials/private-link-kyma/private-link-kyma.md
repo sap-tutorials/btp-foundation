@@ -1,7 +1,7 @@
 ---
 parser: v2
 author_name: Madeline Schaefer
-author_ profile: https://github.com/Madeline-Schaefer
+author_profile: https://github.com/Madeline-Schaefer
 auto_validation: true
 time: 10
 tags: [tutorial>beginner, software-product-function>sap-private-link-service, products>sap-business-technology-platform, tutorial>license, software-product-function>sap-btp-cockpit, software-product>sap-integration-suite]
@@ -67,8 +67,8 @@ Use **+** and **-** to increase or decrease the quota of the SAP Private Link se
 
 You can enable Kyma runtime by following one of the tutorials:
 
- - [Enable SAP BTP, Kyma Runtime Using the Command Line](https://developers.sap.com/tutorials/btp-cli-setup-kyma-cluster.html)
- - [Enable SAP BTP, Kyma Runtime](https://developers.sap.com/tutorials/cp-kyma-getting-started.html)
+ - [Enable Kyma runtime on SAP platform Using the Command Line](https://developers.sap.com/tutorials/btp-cli-setup-kyma-cluster.html)
+ - [Enable Kyma runtime on SAP platform](https://developers.sap.com/tutorials/cp-kyma-getting-started.html)
 
 
 Congratulations! You have successfully completed the onboarding of SAP Private Link service. Continue with [Connect SAP Private Link Service to Microsoft Azure Private Link Service with Kyma](private-link-microsoft-azure).

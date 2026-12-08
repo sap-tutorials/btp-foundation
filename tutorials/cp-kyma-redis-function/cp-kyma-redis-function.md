@@ -8,14 +8,14 @@ author_name: Grzegorz Karaluch
 author_profile: https://github.com/grego952
 ---
 
-# Use Redis in SAP BTP, Kyma Runtime to Store and Retrieve Data
+# Use Redis in Kyma runtime on SAP platform to Store and Retrieve Data
 
 <!-- description --> Deploy Redis and configure two Serverless Functions to cache and retrieve data from the Redis instance within Kyma runtime on SAP platform.
 
 ## Prerequisites
 
 - [Kyma provisioned](https://developers.sap.com/tutorials/cp-kyma-getting-started.html)
-- [Deploy Commerce Mock Application in SAP BTP, Kyma Runtime](cp-kyma-mocks) tutorial completed
+- [Deploy Commerce Mock Application in Kyma runtime on SAP platform](cp-kyma-mocks) tutorial completed
 
 ## You will learn
 

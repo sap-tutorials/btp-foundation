@@ -8,11 +8,11 @@ primary_tag: software-product>sap-business-technology-platform
 keywords: btp, btp cli, btpcli, command line, command line interface, command line tool, sap btp command line interface
 ---
 
-# Enable SAP BTP, Kyma Runtime Using the Command Line
-<!-- description --> Enabling SAP BTP, Kyma Runtime means creating a Kyma environment instance, i.e. a Kyma cluster. You can then use the Kyma cluster to build applications and extensions to SAP and third-party solutions, manage roles, have your Kubernetes objects backed up, and view metrics and logs.   
+# Enable Kyma runtime on SAP platform Using the Command Line
+<!-- description --> Enabling Kyma runtime on SAP platform means creating a Kyma environment instance, i.e. a Kyma cluster. You can then use the Kyma cluster to build applications and extensions to SAP and third-party solutions, manage roles, have your Kubernetes objects backed up, and view metrics and logs.   
 
 ## You will learn
-  - How to set up a Kyma cluster in a subaccount on SAP BTP, without using the SAP BTP cockpit (see [Enable SAP BTP, Kyma Runtime](cp-kyma-getting-started) for the same procedure in the cockpit).
+  - How to set up a Kyma cluster in a subaccount on SAP BTP, without using the SAP BTP cockpit (see [Enable Kyma runtime on SAP platform](cp-kyma-getting-started) for the same procedure in the cockpit).
   - That the creation of the Kyma cluster takes about 15 - 25 minutes. It happens after step 3 in this tutorial, so you might want to plan in a coffee break before continuing with step 4.
 
 ## Prerequisites
@@ -176,7 +176,7 @@ To learn more about the Kyma environment and its functionality, see:
 - [kyma-project](https://kyma-project.io/#/)
 - [Kyma - YouTube](https://www.youtube.com/channel/UC8Q8bBtYe9gQN-dQ-_L8JvQ)
 - [Cloud Native for Beginners - YouTube](https://youtube.com/playlist?list=PL6RpkC85SLQCwaJ54TAAHMvSl5wpVPrai)
-- [Mission: Develop a Full-Stack Application in SAP BTP, Kyma Runtime](mission.cp-kyma-full-stack)
+- [Mission: Develop a Full-Stack Application in Kyma runtime on SAP platform](mission.cp-kyma-full-stack)
 
 
 
