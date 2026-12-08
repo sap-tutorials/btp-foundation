@@ -15,7 +15,7 @@ primary_tag: software-product-function>sap-private-link-service
 - You have a global account and subaccount on SAP Business Technology Platform with SAP Private Link service entitlement: [Set Up SAP Private Link service ](private-link-onboarding).
 - You have created a Microsoft Azure Private Link Service in the Azure Portal. You only have to create the Load Balancer resources (pool and rules) and the private link service. The section "Create a private endpoint" can be skipped, as SAP Private Link service will establish the connection for you. See [Create a Private Link service by using the Azure portal](https://docs.microsoft.com/en-us/azure/private-link/create-private-link-service-portal).
 When creating the Azure Private Link service, make sure you allowlist the SAP BTP CF Subscription IDs as described in [Only allow requests from SAP BTP CF's Azure subscription](https://help.sap.com/docs/PRIVATE_LINK/42acd88cb4134ba2a7d3e0e62c9fe6cf/844bca7a51f04a15be865b9a6c1867b0.html?locale=en-US&version=CLOUD).
-- You have enabled Kyma Runtime and configured kubectl CLI. See [Enable SAP BTP, Kyma Runtime Using the Command Line](https://developers.sap.com/tutorials/btp-cli-setup-kyma-cluster.html)
+- You have enabled Kyma Runtime and configured kubectl CLI. See [Enable Kyma runtime on SAP platform Using the Command Line](https://developers.sap.com/tutorials/btp-cli-setup-kyma-cluster.html)
 
 ## You will learn
   - How to create a SAP Private Link service instance to connect to your Microsoft Azure Private Link Service using kubectl CLI
@@ -31,7 +31,7 @@ When creating the Azure Private Link service, make sure you allowlist the SAP BT
 ### Check offerings of Private Link service 
 
 
-After you've logged in as described in [Enable SAP BTP, Kyma Runtime Using the Command Line](https://developers.sap.com/tutorials/btp-cli-setup-kyma-cluster.html), you can check all available entitlements for your subaccount. Open a command prompt and enter the following command:
+After you've logged in as described in [Enable Kyma runtime on SAP platform Using the Command Line](https://developers.sap.com/tutorials/btp-cli-setup-kyma-cluster.html), you can check all available entitlements for your subaccount. Open a command prompt and enter the following command:
 
 ```Shell/Bash
 btp list accounts/entitlements

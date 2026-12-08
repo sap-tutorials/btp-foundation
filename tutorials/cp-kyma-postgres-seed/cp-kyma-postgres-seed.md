@@ -8,7 +8,7 @@ author_name: Grzegorz Karaluch
 author_profile: https://github.com/grego952
 ---
 
-# Use and Seed SAP BTP PostgreSQL in SAP BTP, Kyma Runtime
+# Use and Seed SAP BTP PostgreSQL in Kyma runtime on SAP platform
 <!-- description --> Use a BTP-managed PostgreSQL instance with Kyma workloads and seed it with sample data.
 
 ## Prerequisites

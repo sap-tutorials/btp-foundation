@@ -8,7 +8,7 @@ author_name: Grzegorz Karaluch
 author_profile: https://github.com/grego952
 ---
 
-# Use Gateway API to Expose a Workload in SAP BTP, Kyma Runtime
+# Use Gateway API to Expose a Workload in Kyma runtime on SAP platform
 <!-- description --> Use Gateway API to expose a workload.
 
 ## Prerequisites

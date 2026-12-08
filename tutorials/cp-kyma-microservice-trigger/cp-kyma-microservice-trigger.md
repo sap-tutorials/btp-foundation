@@ -15,9 +15,9 @@ author_profile: https://github.com/grego952
  - [`kubectl` configured to kubeconfig downloaded from Kyma runtime on SAP platform](cp-kyma-download-cli)
  - [Eventing and NATS modules enabled](https://help.sap.com/docs/btp/sap-business-technology-platform/enable-and-disable-kyma-module)
  - [Kyma Eventing backend configured](https://help.sap.com/docs/btp/sap-business-technology-platform/choose-backend-for-kyma-eventing)
- - [Deploy a Go PostgreSQL API Endpoint in SAP BTP, Kyma Runtime](cp-kyma-api-postgres-golang) tutorial completed
- - [Deploy the SAPUI5 Frontend in SAP BTP, Kyma Runtime](https://developers.sap.com/tutorials/cp-kyma-frontend-ui5-postgresql.html) tutorial completed
- - [Deploy the Commerce Mock Application in SAP BTP, Kyma Runtime](cp-kyma-mocks) tutorial completed
+ - [Deploy a Go PostgreSQL API Endpoint in Kyma runtime on SAP platform](cp-kyma-api-postgres-golang) tutorial completed
+ - [Deploy the SAPUI5 Frontend in Kyma runtime on SAP platform](https://developers.sap.com/tutorials/cp-kyma-frontend-ui5-postgresql.html) tutorial completed
+ - [Deploy the Commerce Mock Application in Kyma runtime on SAP platform](cp-kyma-mocks) tutorial completed
 
 ## You will learn
   - How to trigger a microservice with an event

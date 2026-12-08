@@ -8,7 +8,7 @@ author_name: Grzegorz Karaluch
 author_profile: https://github.com/grego952
 ---
 
-# Enable SAP BTP, Kyma Runtime
+# Enable Kyma runtime on SAP platform
 <!-- description --> Kyma runtime on SAP platform is a Kubernetes cluster which is comprised of a collection of projects united together to simplify the extension, and integration of software.
 
 ## Prerequisites

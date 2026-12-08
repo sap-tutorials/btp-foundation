@@ -8,7 +8,7 @@ author_name: Grzegorz Karaluch
 author_profile: https://github.com/grego952
 ---
 
-# Deploy Commerce Mock Application in SAP BTP, Kyma Runtime
+# Deploy Commerce Mock Application in Kyma runtime on SAP platform
 <!-- description --> Deploy and connect the Commerce mock application to Kyma runtime on SAP platform.
 
 ## Prerequisites
@@ -46,7 +46,7 @@ The Kyma mock application contains lightweight substitutes for SAP applications 
 
 ### Apply resources to Kyma runtime on SAP platform
 
-> If you're working on the **Develop a Full-Stack Application in SAP BTP, Kyma Runtime** mission, you can use namespace created before (`dev`) and go directly to point 3.
+> If you're working on the **Develop a Full-Stack Application in Kyma runtime on SAP platform** mission, you can use namespace created before (`dev`) and go directly to point 3.
 
 1. In your Kyma dashboard, go to **Namespaces** and choose **Create**.
 

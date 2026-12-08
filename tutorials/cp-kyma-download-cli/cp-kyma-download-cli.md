@@ -12,7 +12,7 @@ author_profile: https://github.com/grego952
 <!-- description --> Download and install kubectl - the Kubernetes command line tool that allows access to Kyma runtime on SAP platform.
 
 ## Prerequisites
- - **Tutorials:** [Enable SAP BTP, Kyma Runtime](https://developers.sap.com/tutorials/cp-kyma-getting-started.html)
+ - **Tutorials:** [Enable Kyma runtime on SAP platform](https://developers.sap.com/tutorials/cp-kyma-getting-started.html)
 
 ## You will learn  
   - How to download kubectl - the Kubernetes command line tool
