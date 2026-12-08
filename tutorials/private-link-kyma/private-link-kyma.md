@@ -1,6 +1,7 @@
 ---
 parser: v2
 author_name: Madeline Schaefer
+author_profile: https://github.com/Madeline-Schaefer
 author_ profile: https://github.com/Madeline-Schaefer
 auto_validation: true
 time: 10
