@@ -2,7 +2,6 @@
 parser: v2
 author_name: Madeline Schaefer
 author_profile: https://github.com/Madeline-Schaefer
-author_profile: https://github.com/Madeline-Schaefer
 auto_validation: true
 time: 10
 tags: [tutorial>beginner, software-product-function>sap-private-link-service, products>sap-business-technology-platform, tutorial>license, software-product-function>sap-btp-cockpit, software-product>sap-integration-suite]
