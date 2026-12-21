@@ -1,0 +1,13 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+On which level can you manage entitlements?
+
+###Match
+@stored-in-ims
+[ ] global account
+[ ] directory
+[ ] subaccount
+[VALIDATE_1]

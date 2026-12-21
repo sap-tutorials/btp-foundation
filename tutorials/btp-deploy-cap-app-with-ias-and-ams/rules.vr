@@ -6,10 +6,10 @@ multiple-choice
 To develop your CAP application, which development configuration should you choose in SAP Business Application Studio?
 
 ###Match
+@stored-in-ims
 [ ] Full-Stack Java
 [ ] Full-Stack ABAP
-[x] Full-Stack Node.JS
-
+[ ] Full-Stack Node.JS
 [VALIDATE_1]
 
 [VALIDATE_4]
@@ -20,9 +20,9 @@ multiple-choice
 True or False? The **npm i** command adds the **package.json** file.
 
 ###Match
+@stored-in-ims
 [ ] True
-[x] False
-
+[ ] False
 [VALIDATE_4]
 
 [VALIDATE_5]
@@ -33,8 +33,8 @@ multiple-choice
 Which file do you need to update to add the Fiori preview?
 
 ###Match
+@stored-in-ims
 [ ] node_modules
-[x] package.json
+[ ] package.json
 [ ] ams
-
 [VALIDATE_5]

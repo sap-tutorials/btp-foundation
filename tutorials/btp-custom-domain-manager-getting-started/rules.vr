@@ -1,0 +1,41 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+If you're a PaaS customer with your own Cloud Foundry organization, which of the following options should you choose when creating your custom domain?
+
+###Match
+@stored-in-ims
+[ ] for your Subaccount's SaaS Subscription
+[ ] for your reserved domain
+[ ] for your Subaccount's CF Organization
+[VALIDATE_3]
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+True or False? Certificates that are in use can only be viewed, not deleted.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_5]
+
+[VALIDATE_6]
+###Rule
+multiple-choice
+
+###Question
+If you're a SaaS user, which of the following options should you choose as the first step when creating your server certificate?
+
+###Match
+@stored-in-ims
+[ ] for your Subaccount's SaaS Subscription
+[ ] for your (wildcard) Custom Domains
+[ ] for your Subaccount's CF Organization
+[ ] for your Custom Domain SaaS Routes
+[VALIDATE_6]

@@ -1,0 +1,13 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+What's the purpose of configuring a webhook between your repository and SAP Continuous Integration and Delivery?
+
+###Match
+@stored-in-ims
+[ ] It sets the deploy target for SAP Continuous Integration and Delivery.
+[ ] It lets SAP Continuous Integration and Delivery connect to private repositories.
+[ ] It automates your SAP Continuous Integration and Delivery builds.
+[VALIDATE_5]
