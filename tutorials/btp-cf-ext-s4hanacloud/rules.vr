@@ -1,0 +1,10 @@
+[VALIDATE_11]
+###Rule
+regex
+
+###Question
+Copy the URL in the Application Routes screen area and paste it here. Make sure to skip the "https://" prefix.
+
+###Match
+@stored-in-ims
+[VALIDATE_11]

@@ -1,0 +1,66 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which file contains information about the buildpack that provides the runtime on which you deploy your Java application?
+
+###Match
+@stored-in-ims
+[ ] HelloWorldApplication.java
+[ ] MainController.java
+[ ] manifest.yml
+[VALIDATE_3]
+
+
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Which service provides the authentication for your Java application?
+
+###Match
+@stored-in-ims
+[ ] Authorization and Trust Management (XSUAA)
+[ ] Identity Authentication
+[ ] SAP Credential Store
+[ ] SAP HANA Cloud
+[VALIDATE_5]
+
+
+
+
+[VALIDATE_6]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] MainController.java file provides the "Display" scope.
+[ ] xs-security.json file provides the "Display" scope.
+[ ] No matter what changes you make, you must always redeploy both applications - "helloworld" and "web".
+[ ] After executing the last step, if you reload the "helloworld" application in the browser, you can no longer access its content.
+[VALIDATE_6]
+
+
+
+[VALIDATE_7]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] Authorization in the SAP BTP, Cloud Foundry environment is provided by the XSUAA service.
+[ ] Authorization in the SAP BTP, Cloud Foundry environment is provided by the Identity Authentication service.
+[ ] After executing the last step, when you try to directly access the "helloworld" application, error code 403 Forbidden is returned.
+[ ] After executing the last step, you successfully access the "helloworld" application through the app router and see the "Hello World!" message.
+[VALIDATE_7]

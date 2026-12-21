@@ -1,0 +1,51 @@
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which file contains information about the buildpack that provides the runtime on which you deploy your application?
+
+###Match
+@stored-in-ims
+[ ] requirements.txt
+[ ] manifest.yml
+[ ] runtime.txt
+[ ] server.py
+[VALIDATE_3]
+
+
+
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+Which service provides the authentication for your application?
+
+###Match
+@stored-in-ims
+[ ] Authorization and Trust Management (XSUAA)
+[ ] Identity Authentication
+[ ] SAP Credential Store
+[ ] SAP HANA Cloud
+[VALIDATE_5]
+
+
+
+
+[VALIDATE_6]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] Authorization in the SAP BTP, Cloud Foundry environment is provided by the XSUAA service.
+[ ] Authorization in the SAP BTP, Cloud Foundry environment is provided by the SAP HANA Cloud service.
+[ ] On the very last step, when you try to directly access the "myapp" application, error code "401 Unauthorized" is returned.
+[ ] On the very last step, you successfully access the "myapp" application through the app router and see the current time.
+[ ] On the very last step, you successfully access the "myapp" application through the app router and see the "Hello World!" message.
+[VALIDATE_6]
