@@ -1,0 +1,47 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+How did you import the folder in Eclipse?
+
+###Match
+@stored-in-ims
+[ ] As a resource from an archive file.
+[ ] As an application client JAR file.
+[ ] As an EAR file.
+[ ] As an existing Maven project.
+[ ] As a plugin or fragment
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+What parameters have you set the values for in the `Configuration.java` class?
+
+###Match
+@stored-in-ims
+[ ] User
+[ ] Password
+[ ] Global accounts
+[ ] Subaccounts
+[ ] Applications
+[ ] Hosts
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What have you verified for the dashboard application?
+
+###Match
+@stored-in-ims
+[ ] The metrics of a stopped Java application.
+[ ] The application metrics of a running Java application.
+[ ] The state of each running Java application and then the metrics of each application's processes.
+[ ] Only the states of the processes.
+[VALIDATE_4]

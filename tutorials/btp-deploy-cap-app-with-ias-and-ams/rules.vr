@@ -1,0 +1,40 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+To develop your CAP application, which development configuration should you choose in SAP Business Application Studio?
+
+###Match
+@stored-in-ims
+[ ] Full-Stack Java
+[ ] Full-Stack ABAP
+[ ] Full-Stack Node.JS
+[VALIDATE_1]
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+True or False? The **npm i** command adds the **package.json** file.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_4]
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+Which file do you need to update to add the Fiori preview?
+
+###Match
+@stored-in-ims
+[ ] node_modules
+[ ] package.json
+[ ] ams
+[VALIDATE_5]

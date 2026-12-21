@@ -1,0 +1,50 @@
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which file contains information about the buildpack providing the runtime on which you deploy your application?
+
+###Match
+@stored-in-ims
+[ ] package.json
+[ ] manifest.yml
+[ ] start.js
+[VALIDATE_2]
+
+
+
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which service provides the authentication for your application?
+
+###Match
+@stored-in-ims
+[ ] Authorization and Trust Management (XSUAA)
+[ ] Identity Authentication
+[ ] SAP Credential Store
+[ ] SAP HANA Cloud
+[VALIDATE_3]
+
+
+
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] Authorization in the SAP BTP, Cloud Foundry environment is provided by the XSUAA service.
+[ ] Authorization in the SAP BTP, Cloud Foundry environment is provided by the Identity Authentication service.
+[ ] After executing the last step, when you try to directly access the "myapp" application, error code 500 is returned.
+[ ] After executing the last step, you successfully access the "myapp" application through the app router and see the current list of users.
+[ ] After executing the last step, you successfully access the "myapp" application through the app router and can enter another name to the user list.
+[VALIDATE_5]

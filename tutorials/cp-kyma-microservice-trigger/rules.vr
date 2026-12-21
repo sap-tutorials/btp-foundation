@@ -1,0 +1,24 @@
+[VALIDATE_3]
+###Rule
+exact-match
+
+###Question
+What status indicates that all of the related resources of the subscription are ready?
+
+###Match
+@stored-in-ims
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What property of a subscription definition is used to specify the application which publishes the events?
+
+###Match
+@stored-in-ims
+[ ] The property spec.filter.subscriber.name
+[ ] The property spec.filter.filters.eventType.value
+[ ] spec.sink
+[VALIDATE_4]

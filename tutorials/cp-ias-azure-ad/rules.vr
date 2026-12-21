@@ -1,0 +1,15 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which other SAP templates for enterprise applications are available?
+
+###Match
+@stored-in-ims
+[ ] SAP Solution Manager
+[ ] SAP Analytics Cloud
+[ ] SAP Cloud Platform
+[ ] SAP HANA
+[ ] SAP NetWeaver
+[VALIDATE_2]

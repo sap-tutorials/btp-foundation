@@ -1,0 +1,14 @@
+[VALIDATE_7]
+###Rule
+multiple-choice
+
+###Question
+Which of the following command lines do you need to create your private endpoint? You can select more than one answer.
+
+###Match
+@stored-in-ims
+[ ] ~ cf upgrade service
+[ ] ~ cf marketplace
+[ ] ~ cf services
+[ ] ~ cf create-service
+[VALIDATE_7]

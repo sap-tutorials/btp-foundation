@@ -1,0 +1,27 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+What is the function of a Formation?
+
+###Match
+@stored-in-ims
+[ ] To configure a runtime.
+[ ] To pair an application to the SAP Cloud Platform.
+[ ] To connect one or more systems to a runtime.
+[VALIDATE_5]
+
+[VALIDATE_6]
+###Rule
+multiple-choice
+
+###Question
+What is the purpose of pairing an application? (Multiple answers are correct)
+
+###Match
+@stored-in-ims
+[ ] To establish a trust between a system and the SAP Kyma runtime.
+[ ] To register APIs and events to a runtime.
+[ ] To simplify the connectivity between the SAP Kyma runtime and external systems.
+[VALIDATE_6]

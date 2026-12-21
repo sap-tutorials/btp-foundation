@@ -1,0 +1,14 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+On which level do you assign quotas for SAP Private Link service?
+
+###Match
+@stored-in-ims
+[ ] space level
+[ ] global account level
+[ ] subaccount level
+[ ] org level
+[VALIDATE_1]

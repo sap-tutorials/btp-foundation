@@ -1,0 +1,26 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Why is a regex placeholder used in the parameter TENANT_HOST_PATTERN?
+
+###Match
+@stored-in-ims
+[ ] The regex placeholder is not necessary, it could be switched to a hardcoded route.
+[ ] Because numerous consumer accounts can subscribe to the application and their subdomain is not known beforehand.
+[VALIDATE_2]
+
+[VALIDATE_7]
+###Rule
+single-choice
+
+###Question
+What parts create the final route for consumer subaccounts to access the SaaS application?
+
+###Match
+@stored-in-ims
+[ ] The subdomain of the provider subaccount and the TENANT_HOST_PATTERN.
+[ ] The subdomain of the consumer subaccount and the TENANT_HOST_PATTERN.
+[ ] The subdomain id of the consumer subaccount and the TENANT_HOST_PATTERN.
+[VALIDATE_7]

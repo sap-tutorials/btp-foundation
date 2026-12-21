@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+In the index.js file, which scope is checked for in checkLocalScope()?
+
+###Match
+@stored-in-ims
+[ ] write
+[ ] update
+[ ] read
+[VALIDATE_2]
