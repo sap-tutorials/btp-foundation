@@ -6,8 +6,7 @@ exact-match
 What is the status of the function after it successfully builds?
 
 ###Match
-Running
-
+@stored-in-ims
 [VALIDATE_7]
 
 [VALIDATE_10]
@@ -18,8 +17,8 @@ single-choice
 What process exposes the Events and APIs of a connected system to a namespace?
 
 ###Match
-[x] The binding of the application to the namespace
+@stored-in-ims
+[ ] The binding of the application to the namespace
 [ ] The creating of the service instance
 [ ] The creation of a formation
-
 [VALIDATE_10]

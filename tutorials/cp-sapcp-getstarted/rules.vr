@@ -1,0 +1,15 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+For which of the following tasks do you use the btp CLI?
+
+###Match
+@stored-in-ims
+[ ] Show all available regions in the global account
+[ ] Create a Cloud Foundry environment instance (CF org)
+[ ] Create a Cloud Foundry space
+[ ] Assign entitlements to a subaccount
+[VALIDATE_3]
+

@@ -1,0 +1,67 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What command do you use to compile, test, and package the 'cloud-sample-webhooks-main' project?
+
+###Match
+@stored-in-ims
+[ ] mvn clean
+[ ] mvn install
+[ ] mvn clean install
+[ ] mvn compile
+[ ] mvn package
+[VALIDATE_3]
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Which API name did you select for the platform API OAuth client?
+
+###Match
+@stored-in-ims
+[ ] Solution Lifecycle Management
+[ ] Configuration Service
+[ ] Audit Log Service
+[ ] Monitoring Service
+[ ] Another
+[VALIDATE_6]
+
+
+
+[VALIDATE_8]
+###Rule
+single-choice
+
+###Question
+What are you supposed to enter in the 'JVM Arguments' field?
+
+###Match
+@stored-in-ims
+[ ] -DverificationToken=<JVM_argument>
+[ ] <JVM_argument>
+[ ] -DverificationToken=<token_ID>
+[ ] <token_ID>
+[ ] Another
+[VALIDATE_8]
+
+
+
+[VALIDATE_11]
+###Rule
+single-choice
+
+###Question
+What name are you supposed to use for the destination?
+
+###Match
+@stored-in-ims
+[ ] destination
+[ ] destination-on-premise
+[ ] on-premise-destination
+[ ] on-premise
+[ ] Another
+[VALIDATE_11]

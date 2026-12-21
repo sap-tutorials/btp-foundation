@@ -1,0 +1,70 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+How did you import the folder in Eclipse?
+
+###Match
+@stored-in-ims
+[ ] As a resource from an archive file.
+[ ] As an application client JAR file.
+[ ] As an EAR file.
+[ ] As an existing Maven project.
+[ ] As a plugin or fragment
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+What parameters have you set the values for in the `Demo.java` class?
+
+###Match
+@stored-in-ims
+[ ] User
+[ ] Password
+[ ] Email address
+[ ] SMS address
+[ ] Global accounts
+[ ] Subaccounts
+[ ] Applications
+[ ] Hosts
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+What parameters have you set the values for in the `Mailsender.java` class?
+
+###Match
+@stored-in-ims
+[ ] Network protocol
+[ ] Network port
+[ ] Email account
+[ ] Email password
+[ ] Global accounts
+[ ] Subaccounts
+[ ] Applications
+[ ] Hosts
+[VALIDATE_4]
+
+[VALIDATE_5]
+###Rule
+multiple-choice
+
+###Question
+What have you verified for the dashboard application?
+
+###Match
+@stored-in-ims
+[ ] You have received an email with information that the metric has reached a critical state.
+[ ] You have received an SMS with information that the metric has reached a critical state 3 times.
+[ ] Your application is restarted when you receive the notification three times.
+[ ] Your application is stopped when you receive the notification three times.
+[ ] Your subaccount is deactivated when you receive the notification three times.
+[ ] Your global account is deactivated when you receive the notification three times.
+[VALIDATE_5]
